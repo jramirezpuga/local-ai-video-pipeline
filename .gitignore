@@ -1,0 +1,35 @@
+# macOS y Python
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos multimedia pesados
+*.mp4
+*.mov
+*.MOV
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# Carpetas de trabajo, renders y estado local
+renders/
+cortes/
+clips_crudos/
+slides_png/
+memes/
+memes_crudos/
+musica/
+fotos_x5m/
+.cache_state.json
