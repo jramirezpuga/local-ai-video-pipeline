@@ -33,3 +33,7 @@ memes_crudos/
 musica/
 fotos_x5m/
 .cache_state.json
+
+# Carpetas de trabajo intermedias
+*_work*/
+cortes_*/
